@@ -18,9 +18,11 @@
 | 일 | 월 | 화 | 수 | 목 | 금 | 토 |
 |:--:|:--:|:--:|:--:|:--:|:--:|:--:|
 | **1** | <div align="center"> **2**<br> [TODOLIST→REACT로 바꾸기](https://github.com/se5ri/React/wiki/25.06.02) </div> | **3** | <div align="center"> **4**<br> [ch01 REACT (VITE), ch02 hello,todo,vite](https://github.com/se5ri/React/wiki/25.06.04) </div> | <div align="center"> **5**<br> [ch02 JSX, Props](https://github.com/se5ri/React/wiki/25.06.05) </div> | **6** | **7** |
-| **8** | **9** | **10** | **11** | **12** | **13** | **14** |
+| **8** | <div align="center"> **9**<br> [State 11~14](https://github.com/se5ri/React/wiki/25.06.09)  </div> | **10** | **11** | **12** | **13** | **14** |
 | **15** | **16** | **17** | **18** | **19** | **20** | **21** |
 | **22** | **23** | **24** | **25** | **26** | **27** | **28** |
 | **29** | **30** |   |   |   |   |   |
 
 - **3일 (수): 휴강**
+- **6일 (금): 휴강**
+
