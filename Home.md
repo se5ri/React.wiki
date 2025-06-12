@@ -18,7 +18,7 @@
 | 일 | 월 | 화 | 수 | 목 | 금 | 토 |
 |:--:|:--:|:--:|:--:|:--:|:--:|:--:|
 | **1** | <div align="center"> **2**<br> [TODOLIST→REACT로 바꾸기](https://github.com/se5ri/React/wiki/25.06.02) </div> | **3** | <div align="center"> **4**<br> [ch01 REACT (VITE), ch02 hello,todo,vite](https://github.com/se5ri/React/wiki/25.06.04) </div> | <div align="center"> **5**<br> [ch02 JSX, Props](https://github.com/se5ri/React/wiki/25.06.05) </div> | **6** | **7** |
-| **8** | <div align="center"> **9**<br> [State 11~14](https://github.com/se5ri/React/wiki/25.06.09)  </div> | <div align="center"> **10**<br> [ ch02:State 15~16, ch03:01 ](https://github.com/se5ri/React/wiki/25.06.10)  </div> | <div align="center"> **11**<br> [ ch03 02(functionbase)~03(lifecycle), ch04-hooks 01(useState)~02(useEffect) ](https://github.com/se5ri/React/wiki/25.06.11)  </div> | **12** | **13** | **14** |
+| **8** | <div align="center"> **9**<br> [State 11~14](https://github.com/se5ri/React/wiki/25.06.09)  </div> | <div align="center"> **10**<br> [ ch02:State 15~16, ch03:01 ](https://github.com/se5ri/React/wiki/25.06.10)  </div> | <div align="center"> **11**<br> [ ch03 02(functionbase)~03(lifecycle), ch04-hooks 01(useState)~02(useEffect) ](https://github.com/se5ri/React/wiki/25.06.11)  </div> | <div align="center"> **12**<br> [ch04-hooks 02~04 useEffect,useReducer,useRef](https://github.com/se5ri/React/wiki/25.06.12)  </div> | **13** | **14** |
 | **15** | **16** | **17** | **18** | **19** | **20** | **21** |
 | **22** | **23** | **24** | **25** | **26** | **27** | **28** |
 | **29** | **30** |   |   |   |   |   |
