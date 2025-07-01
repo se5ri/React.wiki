@@ -23,6 +23,17 @@
 | **22** | <div align="center"> **23**<br> [ch9-01 Fetch API](https://github.com/se5ri/React/wiki/25.06.23)  </div> | <div align="center"> **24**<br> [ch09-01 Fetch API, 02 Axios 라이브러리, 03 React Query 라이브러리](https://github.com/se5ri/React/wiki/25.06.24) </div> | <div align="center"> **25**<br> [ch06-01 Prop Drilling,02 Context API - useContext 훅 ,03-use](https://github.com/se5ri/React/wiki/25.06.25) </div> | <div align="center"> **26**<br> [ch07-02 Jotai,03 Zustand, ch07- 01 css,02 module,03 styled, 04 tailwind](https://github.com/se5ri/React/wiki/25.06.26) </div> | **27** | **28** |
 | **29** | <div align="center"> **30**<br> [ch12 05 lazy loading, ch09 05 Suspense, ch10 nextjs](https://github.com/se5ri/React/wiki/25.06.30) </div>  |   |   |   |   |   |
 
+
 - **3일 (수): 휴강**
 - **6일 (금): 휴강**
+
+# 📅 2025년 7월 달력
+
+| 일 | 월 | 화 | 수 | 목 | 금 | 토 |
+|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|    |    |  <div align="center"> **1**<br> [ch10 02nextjs](https://github.com/se5ri/React/wiki/25.07.01) </div>| **2** | **3** | **4** | **5** |
+| **6** | **7** | **8** | **9** | **10** | **11** | **12** |
+| **13** | **14** | **15** | **16** | **17** | **18** | **19** |
+| **20** | **21** | **22** | **23** | **24** | **25** | **26** |
+| **27** | **28** | **29** | **30** | **31** |    |    |
 
